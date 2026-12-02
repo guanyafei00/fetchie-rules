@@ -1,8 +1,8 @@
 {
-  "version": "0.3.5",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.5/Keepsake.Setup.0.3.5.exe",
-  "sha256": "69205186d325020bec39ad86a2b2ea653f92c1f02d5b0c768fac496d4473d80e",
-  "notes": "这版把操作入口理顺了一遍，更顺手也更好找：\n\n- 订阅卡片合并成一个智能按钮：正常时一键追更，暂停后一键恢复，不用再翻菜单\n- 订阅管理和内容详情收进右上角的档案抽屉，设置页拆分出「高级」页，重复入口大幅精简\n- 任务队列改成卡片式布局，输入框和状态卡片与订阅主页统一了尺寸，看起来更整齐\n- 修掉手动保存视图混入订阅内容的问题（来源标记判定错误，历史记录会自动纠正）\n- 若干显示与交互细节修正",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.5",
-  "sig": "hT9oVRU1HHwN1JDB4AFdjsiHtRChgzEYzZEVWi1BMjtT0VkaONAqZ/e9hiQkrZZhDMEXTEc8I48HqeDOU7orDQ=="
+  "version": "0.3.6",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.6/Keepsake.Setup.0.3.6.exe",
+  "sha256": "e78f75f6028ca848ddad4f7063fce263e7a3856c93e99eaf9b3fdfc596f6b882",
+  "notes": "这版界面全面翻新，同时补上了几个等了很久的能力：\n\n- 全新视觉：更紧凑的排版、西文与数字换用新字体、深色背景更柔和\n- 任务卡新增步骤时间线：识别 → 探测 → 下载 → 落盘 → 后处理，一眼看到卡在哪一步\n- 浏览器插件：在网页上右键即可把内容收进 Keepsake（设置页「浏览器插件」卡中开启）\n- 抖音视频保存：首次使用打开登录窗口，之后自动带登录态下载\n- 支持分段流视频；合集可以挑选单集保存\n- 新增上手清单卡片，完成一步自动打勾；空订阅页提供三个示例源，点击即可试订\n- 窄窗口下侧栏自动改为浮层，小屏也好用\n- 手动挨个检查同一站点的订阅时自动错开间隔，降低触发站点风控的概率\n- 凭据加密落盘；更多失败场景给出具体原因和建议做法",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.6",
+  "sig": "+jphbryKJJxIoJ8tI8NnsUJ/nqUEOPBiWoAdl1YYjxHAV8LM3uPGL8X9D9wkYb26jBZzF0M7oI6qNZyKcmqlCw=="
 }
