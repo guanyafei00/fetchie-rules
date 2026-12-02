@@ -1,8 +1,8 @@
 {
-  "version": "0.3.6",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.6/Keepsake.Setup.0.3.6.exe",
-  "sha256": "e78f75f6028ca848ddad4f7063fce263e7a3856c93e99eaf9b3fdfc596f6b882",
-  "notes": "这版界面全面翻新，同时补上了几个等了很久的能力：\n\n- 全新视觉：更紧凑的排版、西文与数字换用新字体、深色背景更柔和\n- 任务卡新增步骤时间线：识别 → 探测 → 下载 → 落盘 → 后处理，一眼看到卡在哪一步\n- 浏览器插件：在网页上右键即可把内容收进 Keepsake（设置页「浏览器插件」卡中开启）\n- 抖音视频保存：首次使用打开登录窗口，之后自动带登录态下载\n- 支持分段流视频；合集可以挑选单集保存\n- 新增上手清单卡片，完成一步自动打勾；空订阅页提供三个示例源，点击即可试订\n- 窄窗口下侧栏自动改为浮层，小屏也好用\n- 手动挨个检查同一站点的订阅时自动错开间隔，降低触发站点风控的概率\n- 凭据加密落盘；更多失败场景给出具体原因和建议做法",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.6",
-  "sig": "+jphbryKJJxIoJ8tI8NnsUJ/nqUEOPBiWoAdl1YYjxHAV8LM3uPGL8X9D9wkYb26jBZzF0M7oI6qNZyKcmqlCw=="
+  "version": "0.3.7",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.7/Keepsake.Setup.0.3.7.exe",
+  "sha256": "6c0ecda448e4b899a712ac5dd49f9d2623c30e538e52d7f4a3c1683fbb7f16ae",
+  "notes": "这版主要是来源更广、细节更稳：\n\n- 新增快手用户订阅追更：设置页「打开快手」登录后即可订阅创作者，新作品自动入库\n- 新增支持 Reddit / Pinterest / Tumblr / Lofter 的图集与图片内容\n- 归档完成可自动生成 AI 摘要（默认关闭，在设置页开启）\n- AI 调用记录支持按天浏览，可一键导出或清空\n- 修复部分站点短链地址无法识别的问题\n- 订阅检查失败时的提示更具体，处理更稳\n- 若干稳定性修复",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.7",
+  "sig": "Ao6aIzq0mm31D5sDcaff9kwfcDpc7CE4HCtPydvOhoyXdYZ9j+dDR4/F5GHbuE63f9g5MZIDYUnVjkNKInetCQ=="
 }
