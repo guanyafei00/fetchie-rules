@@ -1,8 +1,9 @@
 {
-  "version": "0.3.7",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.7/Keepsake.Setup.0.3.7.exe",
-  "sha256": "6c0ecda448e4b899a712ac5dd49f9d2623c30e538e52d7f4a3c1683fbb7f16ae",
-  "notes": "这版主要是来源更广、细节更稳：\n\n- 新增快手用户订阅追更：设置页「打开快手」登录后即可订阅创作者，新作品自动入库\n- 新增支持 Reddit / Pinterest / Tumblr / Lofter 的图集与图片内容\n- 归档完成可自动生成 AI 摘要（默认关闭，在设置页开启）\n- AI 调用记录支持按天浏览，可一键导出或清空\n- 修复部分站点短链地址无法识别的问题\n- 订阅检查失败时的提示更具体，处理更稳\n- 若干稳定性修复",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.7",
-  "sig": "Ao6aIzq0mm31D5sDcaff9kwfcDpc7CE4HCtPydvOhoyXdYZ9j+dDR4/F5GHbuE63f9g5MZIDYUnVjkNKInetCQ=="
+  "version": "0.3.8",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.8/Keepsake.Setup.0.3.8.exe",
+  "sha256": "e3ea31952f0edd8b448a4e36f563ba5f9247b85e5bf15cfe306cfed7cd7211fe",
+  "notes": "## 更新点\n\n**新平台：Mac 版（试水）**\n- 现在 Windows / macOS 双平台：dmg 为 Intel + Apple Silicon 通用的 universal 包\n- 首次打开：右键点击 → 打开（一次即可，未购买开发者证书的公开版先这样装）\n- 首次启动会自动下载转写/下载引擎，需要等一小会儿\n- 浏览器登录态读取首次会弹钥匙串授权，点允许即可\n\n**订阅追更新增两类图文源**\n- 知乎用户：订阅用户主页，新文章/新回答自动归档。游客态会被风控拦截，请先打开知乎受控浏览器登录一次\n- B站UP主专栏：订阅 UP 主专栏页（space.bilibili.com/<uid>/read），新专栏自动归档；公开接口直连，无需登录\n- 单篇文章/回答的粘贴归档本就支持，这次补上的是「订阅后自动追更」\n\n**其它**\n- 知乎/B站专栏条目按文章引擎入库，正文与配图一起收\n- 修复与稳定性若干（详见提交记录）\n\n> Mac 版为首发试水版本，遇到问题欢迎反馈（私有漏洞报告见仓库 Security 页）。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.8",
+  "sig": "ZNMf+1BVDEyY1O256VDPA8HOqdYgfXpSsY5XWRwqOPM6qghUlt+X/ctCwZswgal43coFsPdlryRGUZgomPkPDw==",
+  "built": "2026-12-03"
 }
