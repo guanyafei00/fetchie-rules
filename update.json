@@ -1,9 +1,9 @@
 {
-  "version": "0.3.8",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.8/Keepsake.Setup.0.3.8.exe",
-  "sha256": "e3ea31952f0edd8b448a4e36f563ba5f9247b85e5bf15cfe306cfed7cd7211fe",
-  "notes": "## 更新点\n\n**新平台：Mac 版（试水）**\n- 现在 Windows / macOS 双平台：dmg 为 Intel + Apple Silicon 通用的 universal 包\n- 首次打开：右键点击 → 打开（一次即可，未购买开发者证书的公开版先这样装）\n- 首次启动会自动下载转写/下载引擎，需要等一小会儿\n- 浏览器登录态读取首次会弹钥匙串授权，点允许即可\n\n**订阅追更新增两类图文源**\n- 知乎用户：订阅用户主页，新文章/新回答自动归档。游客态会被风控拦截，请先打开知乎受控浏览器登录一次\n- B站UP主专栏：订阅 UP 主专栏页（space.bilibili.com/<uid>/read），新专栏自动归档；公开接口直连，无需登录\n- 单篇文章/回答的粘贴归档本就支持，这次补上的是「订阅后自动追更」\n\n**其它**\n- 知乎/B站专栏条目按文章引擎入库，正文与配图一起收\n- 修复与稳定性若干（详见提交记录）\n\n> Mac 版为首发试水版本，遇到问题欢迎反馈（私有漏洞报告见仓库 Security 页）。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.8",
-  "sig": "ZNMf+1BVDEyY1O256VDPA8HOqdYgfXpSsY5XWRwqOPM6qghUlt+X/ctCwZswgal43coFsPdlryRGUZgomPkPDw==",
-  "built": "2026-12-03"
+  "version": "0.3.9",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.9/Keepsake.Setup.0.3.9.exe",
+  "sha256": "4a5c57dae76ee58fb5314a1a0fa1e5f0ce4f7596c1dda00e076fe751445d1b6f",
+  "notes": "## 更新点\n\n**通知渠道增强（人不在电脑前也收得到）**\n- 设置页新增「手机推送」：支持 Server酱 / PushPlus（微信服务号推送）与通用 Webhook（POST JSON，可接钉钉/飞书等自建接收端）\n- 四类事件可推送：删帖命中、订阅新内容入库、队列任务完成、订阅连续失败自动暂停\n- 推送凭据加密存本机；同事件 60 秒去重，检查轮询不会轰炸\n- 设置页有「测试推送」按钮，配置完当场验证\n\n**Mac 自动更新器**\n- Mac 版现在可以应用内检查更新并自动升级（下载 dmg → 校验哈希与签名 → 挂载替换 → 重启）\n- 更新清单独立签名（update-mac.json），与 Windows 清单分开验签，防更新通道篡改\n- 0.3.8 的 Mac 用户本次升级仍需手动下载安装一次，之后即可应用内自动更新\n\n**其它**\n- 修复与稳定性若干（详见提交记录）",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.9",
+  "built": "2026-12-04",
+  "sig": "O6lGVA/2NN5m7H0DPWuGG6OFLLmiKiP8aHXWgLwSCuM446cl3sUiT3Bpgvnqz5khGs25W2eOGEslDrHvr+ZwCQ=="
 }

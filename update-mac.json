@@ -1,0 +1,9 @@
+{
+  "version": "0.3.9",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.9/Keepsake-0.3.9-universal.dmg",
+  "sha256": "2cc9d7ed1fb1f681b206f2511261edd7468e55f6f2187689dbbafde1db4e6793",
+  "notes": "## 更新点\n\n**通知渠道增强（人不在电脑前也收得到）**\n- 设置页新增「手机推送」：支持 Server酱 / PushPlus（微信服务号推送）与通用 Webhook（POST JSON，可接钉钉/飞书等自建接收端）\n- 四类事件可推送：删帖命中、订阅新内容入库、队列任务完成、订阅连续失败自动暂停\n- 推送凭据加密存本机；同事件 60 秒去重，检查轮询不会轰炸\n- 设置页有「测试推送」按钮，配置完当场验证\n\n**Mac 自动更新器**\n- Mac 版现在可以应用内检查更新并自动升级（下载 dmg → 校验哈希与签名 → 挂载替换 → 重启）\n- 更新清单独立签名（update-mac.json），与 Windows 清单分开验签，防更新通道篡改\n- 0.3.8 的 Mac 用户本次升级仍需手动下载安装一次，之后即可应用内自动更新\n\n**其它**\n- 修复与稳定性若干（详见提交记录）",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.9",
+  "built": "2026-12-04",
+  "sig": "39DPDhRMWbgp+lL2mcp19yyvYLCa4eaJBDtRUdbOU1JPkCnNEKTwnLZ2GEQcyJ+kXR4wY3O4cOMHAjO/A68cAw=="
+}
