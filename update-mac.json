@@ -1,9 +1,9 @@
 {
-  "version": "0.3.10",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.10/Keepsake-0.3.10-universal.dmg",
-  "sha256": "3f8fdd50aa3ac23de38e5d87fa5f0f43f4965517025a45d41a7403a41f1ca064",
-  "notes": "## 更新点\n\n**界面全面改版**\n- 五个工作区全新布局：内容版心居中、行距与间距统一、信息密度更紧凑\n- 档案库新增列表 / 网格双视图切换，网格视图视频条目直接显示封面\n- 加载与切换有骨架屏过渡；系统「减少动态效果」开启时动画自动关闭\n- 图标全面换为矢量图标；深色模式细节对齐（阴影、遮罩、语义色）\n\n**任务队列管理**\n- 排队任务支持「插队」：下一并发空位优先执行，不打断正在下载的条目\n- 「忽略此条」：误加的链接可加入黑名单，之后不会重复进入队列，随时可解除\n- 新增「完成后暂停」：优雅停止，已开始的任务跑完再停\n- 失败任务一键「重试全部失败」；清除 / 批量取消等操作需二次确认\n- 引擎状态（yt-dlp / gallery-dl / ffmpeg）在任务页直接可见，缺哪个一目了然\n\n**引擎与下载**\n- 修复引擎更新在部分网络环境下必然失败的问题（校验清单拉取跟随重定向 + 双镜像回退）\n- 下载格式选择升级：优先官方原始清晰度、自动剔除伪高清、图集优先原画\n- 粘贴框支持一次粘贴多条链接（换行 / 逗号 / 分号分隔）\n\n**细节**\n- 档案库空格键快速预览，← / → 切换，Esc 关闭\n- 订阅卡片显示「近 7 天」新增数；未检查过的订阅显示「–」而不是误导性的 0\n- 失败提示统一带「下一步怎么办」；打开 / 删除 / 导入导出失败的常见原因直接给出处理建议\n\n## 安装说明\n\n- Windows：下载 `Keepsake.Setup.0.3.10.exe` 安装（旧版本可直接覆盖安装，数据保留）\n- macOS：下载 `Keepsake-0.3.10-universal.dmg`（Intel 与 Apple Silicon 合一）。未做公证，首次打开请右键 →「打开」\n- 应用内更新：0.3.9 及以上版本可应用内直接升级（更新清单经 Ed25519 签名校验）",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.10",
+  "version": "0.3.11",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.11/Keepsake-0.3.11-universal.dmg",
+  "sha256": "8c84b764fb1c9e1badbdd48cf1b743a2f236c4cba0b0bceef2059976c0a00d16",
+  "notes": "## 更新点\n\n**Mac 平台补齐**\n- 图文站下载引擎首次支持 macOS：首次进入引擎页会自动获取（约 12.7 MB），小红书 / X / Instagram 等图文站开始可用\n- 修复 Mac 端引擎更新提示与可用性误报（版本号显示为空、徽章误报缺失）\n\n**档案库**\n- 切换订阅 / 档案不再重复扫描磁盘，大库进页面不再卡顿\n- 存量视频在后台自动补封面（老内容不再只有占位图标）；同时修复视频时长显示错误\n- 归档抽屉新增「一键删除」：整个作者文件夹移入系统回收站（可恢复），订阅与追更不受影响\n- 修复订阅明明有归档、点进去却提示为空的匹配问题（改用下载记录精确关联）\n\n**界面**\n- 系统设置页改为独立卡片布局（圆角与间距与其他页面一致）\n- 全局补充切换过渡动画：子页切换、筛选、批量操作条等（系统「减弱动态效果」设置生效时自动关闭）\n- 修复设置页勾选框说明文字被压成竖条、部分文字行距不一致",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.11",
   "built": "2026-12-08",
-  "sig": "p5sVr50aH9a+bpQSGZ0uY5EHK7Iz0KlOTj185c9cWjiRRYjSaJ7akz6z8ehKtKUAeUTJ0i5OH8bsfOYRv7i/BQ=="
+  "sig": "u9qrts5VvcQm12Lx+44ScEZQrSyUQqgukMci18n1/7CZ4QcRNpvKPqlLZJyYv4TERAwAwcQie06/tclo+VEJCw=="
 }
