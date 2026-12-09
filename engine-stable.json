@@ -40,5 +40,19 @@
     "sha256": "a90e3db6a3fd35f6074b013f948b1aa45b31c6375489d39e572bea3f18336584",
     "notes": "mac ffmpeg 兜底源（arm64=Apple Silicon 原生）：eugeneware/ffmpeg-static b6.1.1（GPL-3.0，LICENSE 随上游资产），固定 tag 直链；ffmpeg-mac.json manifest 404 时启用",
     "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.13"
+  },
+  "bili-probe-macos-x64": {
+    "version": "2026.12.09",
+    "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.14/bili-probe-macos-x64",
+    "sha256": "d48a675039145d01200996f71b7c821c8309d552edb343aa23cc9b87fb016715",
+    "notes": "mac B站订阅检查探针（Keepsake CI PyInstaller 自建，纯标准库，来源 app/tools/bili_probe.py@5040476）：x64=Intel 原生构建，固定 tag 直链；bili-probe-mac.json manifest 404 时启用",
+    "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.14"
+  },
+  "bili-probe-macos-arm64": {
+    "version": "2026.12.09",
+    "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.14/bili-probe-macos-arm64",
+    "sha256": "cd06a95c829c98865d388ee3f51693cadfccc42268c9b98954d63b800014535c",
+    "notes": "mac B站订阅检查探针（Keepsake CI PyInstaller 自建，纯标准库，来源 app/tools/bili_probe.py@5040476）：arm64=Apple Silicon 原生构建，固定 tag 直链；bili-probe-mac.json manifest 404 时启用",
+    "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.14"
   }
 }
