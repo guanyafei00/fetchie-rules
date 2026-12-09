@@ -1,9 +1,9 @@
 {
-  "version": "0.3.12",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.12/Keepsake.Setup.0.3.12.exe",
-  "sha256": "c2dc8f494edafebab6ebc4f52a3fe830c64fbc05027c69c5b164d11abfc18cd0",
-  "notes": "## 更新点\n\n**Mac 引擎修复**\n- 修复引擎「更新完成」后仍显示未安装的问题（更新包缺执行权限）\n- 修复图文站引擎在部分网络环境下提示更新失败（新增固定地址兜底）\n- 引擎损坏或权限异常时，重启应用会自动重新获取\n\n**Windows**\n- 本次更新对 Windows 无功能变化，跟随升级即可",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.12",
+  "version": "0.3.13",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.13/Keepsake.Setup.0.3.13.exe",
+  "sha256": "266a0c776e113c011ffd39e29339de0a42d5628dd14932f296b44ed9c54419c0",
+  "notes": "## 更新点\n\n**Mac 引擎彻底修复**\n- 引擎全面支持双架构：Intel（含黑苹果）与 Apple Silicon 均原生运行\n- 引擎损坏或无法启动时，重启应用会自动重新获取（不再需要手动处理）\n- ffmpeg 在部分网络环境下获取失败的问题：新增国内镜像兜底\n- 更新引擎若无法启动，会显示具体原因并自动回滚（不再出现「更新完成却未安装」的静默失败）\n\n**Windows**\n- 本次更新对 Windows 无功能变化，跟随升级即可",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.13",
   "built": "2026-12-09",
-  "sig": "ptDf+62O4FFGTPj10ZLWcuLLm1cxSnUEu92lJFZILO3bR6Bs4Tun2uVk+OLVMceDmoDkRTe3tazIEV8Nq0zLAA=="
+  "sig": "SQdHFyhQ52PuOYYFK3WoZHwo00+12mHQXoWgupdJTXNmHQCCQOHJtdCmCcHstu/qL9xNoWCBcSmB5IJtBKhOBg=="
 }
