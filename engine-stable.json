@@ -15,9 +15,9 @@
   },
   "gallery-dl-macos": {
     "version": "v1.32.22",
-    "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.11/gallery-dl-macos",
-    "sha256": "e2bfb9a36df27ff1bc2d85ae1f335f0470b55136c18e318d96a1431635b8a03a",
-    "notes": "mac gallery-dl 兜底源：Keepsake CI 自建（上游无 mac 官方二进制），固定 tag 直链；latest manifest 404 时启用（2026-12-09 校验：12,747,168B）",
-    "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.11"
+    "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.12/gallery-dl-macos",
+    "sha256": "176b4bdbdf3bdef84027d88abf7e45c1705f1523f91ed3191f653563bf2fb87d",
+    "notes": "mac gallery-dl 兜底源：Keepsake CI 自建 x86_64（Intel 原生；Apple Silicon 走 Rosetta；2026-12-09 修正 arm64-only 实锤），固定 tag 直链；latest manifest 404 时启用（13,238,096B）",
+    "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.12"
   }
 }
