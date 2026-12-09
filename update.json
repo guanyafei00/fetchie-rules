@@ -1,9 +1,9 @@
 {
-  "version": "0.3.11",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.11/Keepsake.Setup.0.3.11.exe",
-  "sha256": "73b872eb86609095194b395c9d01c927968f777a764383ea73202cedfc300a80",
-  "notes": "## 更新点\n\n**Mac 平台补齐**\n- 图文站下载引擎首次支持 macOS：首次进入引擎页会自动获取（约 12.7 MB），小红书 / X / Instagram 等图文站开始可用\n- 修复 Mac 端引擎更新提示与可用性误报（版本号显示为空、徽章误报缺失）\n\n**档案库**\n- 切换订阅 / 档案不再重复扫描磁盘，大库进页面不再卡顿\n- 存量视频在后台自动补封面（老内容不再只有占位图标）；同时修复视频时长显示错误\n- 归档抽屉新增「一键删除」：整个作者文件夹移入系统回收站（可恢复），订阅与追更不受影响\n- 修复订阅明明有归档、点进去却提示为空的匹配问题（改用下载记录精确关联）\n\n**界面**\n- 系统设置页改为独立卡片布局（圆角与间距与其他页面一致）\n- 全局补充切换过渡动画：子页切换、筛选、批量操作条等（系统「减弱动态效果」设置生效时自动关闭）\n- 修复设置页勾选框说明文字被压成竖条、部分文字行距不一致",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.11",
-  "built": "2026-12-08",
-  "sig": "PnBBpga/iF72xkbM7ezp8xtAbL2ziggKwRPRHDsbk90a6i5WpWlyqS0JBIZfD1+iHNVWL0allzDcDM19HoW/AQ=="
+  "version": "0.3.12",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.12/Keepsake.Setup.0.3.12.exe",
+  "sha256": "c2dc8f494edafebab6ebc4f52a3fe830c64fbc05027c69c5b164d11abfc18cd0",
+  "notes": "## 更新点\n\n**Mac 引擎修复**\n- 修复引擎「更新完成」后仍显示未安装的问题（更新包缺执行权限）\n- 修复图文站引擎在部分网络环境下提示更新失败（新增固定地址兜底）\n- 引擎损坏或权限异常时，重启应用会自动重新获取\n\n**Windows**\n- 本次更新对 Windows 无功能变化，跟随升级即可",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.12",
+  "built": "2026-12-09",
+  "sig": "ptDf+62O4FFGTPj10ZLWcuLLm1cxSnUEu92lJFZILO3bR6Bs4Tun2uVk+OLVMceDmoDkRTe3tazIEV8Nq0zLAA=="
 }
