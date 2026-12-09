@@ -12,5 +12,12 @@
     "sha256": "e14e498e0d95a216b3019b4f899d813ebb322868052f4f0ecfa3a0600deb84b0",
     "notes": "gallery-dl 官方稳定版（哈希取自 Codeberg 官方发布文件实测：22,639,307B，2026-12-06 校验）",
     "page": "https://codeberg.org/mikf/gallery-dl/releases/tag/v1.32.20"
+  },
+  "gallery-dl-macos": {
+    "version": "v1.32.22",
+    "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.11/gallery-dl-macos",
+    "sha256": "e2bfb9a36df27ff1bc2d85ae1f335f0470b55136c18e318d96a1431635b8a03a",
+    "notes": "mac gallery-dl 兜底源：Keepsake CI 自建（上游无 mac 官方二进制），固定 tag 直链；latest manifest 404 时启用（2026-12-09 校验：12,747,168B）",
+    "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.11"
   }
 }
