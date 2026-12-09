@@ -13,11 +13,32 @@
     "notes": "gallery-dl 官方稳定版（哈希取自 Codeberg 官方发布文件实测：22,639,307B，2026-12-06 校验）",
     "page": "https://codeberg.org/mikf/gallery-dl/releases/tag/v1.32.20"
   },
-  "gallery-dl-macos": {
+  "gallery-dl-macos-x64": {
     "version": "v1.32.22",
-    "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.12/gallery-dl-macos",
-    "sha256": "176b4bdbdf3bdef84027d88abf7e45c1705f1523f91ed3191f653563bf2fb87d",
-    "notes": "mac gallery-dl 兜底源：Keepsake CI 自建 x86_64（Intel 原生；Apple Silicon 走 Rosetta；2026-12-09 修正 arm64-only 实锤），固定 tag 直链；latest manifest 404 时启用（13,238,096B）",
-    "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.12"
+    "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.13/gallery-dl-macos-x64",
+    "sha256": "4c36904dd27c548fc5b1ca17aef815a14ccb60d844637ad496a11f4f93c4f8fe",
+    "notes": "mac gallery-dl 兜底源（x64=Intel 原生）：Keepsake CI 自建，固定 tag 直链；latest manifest 404 时启用（2026-12-09 双架构重建）",
+    "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.13"
+  },
+  "gallery-dl-macos-arm64": {
+    "version": "v1.32.22",
+    "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.13/gallery-dl-macos-arm64",
+    "sha256": "a49446f2aab1f2b94528b25bcd3c39755d8bfd495149687cb016426000b46eb0",
+    "notes": "mac gallery-dl 兜底源（arm64=Apple Silicon 原生）：Keepsake CI 自建，固定 tag 直链；latest manifest 404 时启用（2026-12-09 双架构重建）",
+    "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.13"
+  },
+  "ffmpeg-macos-x64": {
+    "version": "6.1.1",
+    "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.13/ffmpeg-macos-x64",
+    "sha256": "ebdddc936f61e14049a2d4b549a412b8a40deeff6540e58a9f2a2da9e6b18894",
+    "notes": "mac ffmpeg 兜底源（x64=Intel 原生）：eugeneware/ffmpeg-static b6.1.1（GPL-3.0，LICENSE 随上游资产），固定 tag 直链；ffmpeg-mac.json manifest 404 时启用",
+    "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.13"
+  },
+  "ffmpeg-macos-arm64": {
+    "version": "6.1.1",
+    "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.13/ffmpeg-macos-arm64",
+    "sha256": "a90e3db6a3fd35f6074b013f948b1aa45b31c6375489d39e572bea3f18336584",
+    "notes": "mac ffmpeg 兜底源（arm64=Apple Silicon 原生）：eugeneware/ffmpeg-static b6.1.1（GPL-3.0，LICENSE 随上游资产），固定 tag 直链；ffmpeg-mac.json manifest 404 时启用",
+    "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.13"
   }
 }
