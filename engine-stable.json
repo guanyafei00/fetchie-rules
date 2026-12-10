@@ -16,14 +16,14 @@
   "gallery-dl-macos-x64": {
     "version": "v1.32.22",
     "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.15/gallery-dl-macos-x64",
-    "sha256": "0d25301751ea547c59667144d64a73de67b32058e699d148e18e215ed586b92e",
+    "sha256": "2377bc4045fadbd8187433dac5977801fd2418657d966c323ca704fa421bd593",
     "notes": "Keepsake CI 构建（gallery-dl-mac.json vv1.32.22），固定 tag 直链兜底",
     "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.15"
   },
   "gallery-dl-macos-arm64": {
     "version": "v1.32.22",
     "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.15/gallery-dl-macos-arm64",
-    "sha256": "20968ef15dbc0dcf95dd9800f397b3641c087c41e111b5c7849f4e90f8c189e1",
+    "sha256": "d9f0543d0d2f1dabe4354a4c2e0fb49d74855969bd48f9956cbceeecb3607f23",
     "notes": "Keepsake CI 构建（gallery-dl-mac.json vv1.32.22），固定 tag 直链兜底",
     "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.15"
   },
@@ -44,14 +44,14 @@
   "bili-probe-macos-x64": {
     "version": "2026.12.10",
     "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.15/bili-probe-macos-x64",
-    "sha256": "33af79ea472a71d94c38989a026e93111337f222852e58deeed1f5f910fffbec",
+    "sha256": "371c3c3341c21ca864dfbc8fec99ec94bc252d815f0eeba07a2e08d81dbb3bf3",
     "notes": "Keepsake CI 构建（bili-probe-mac.json v2026.12.10），固定 tag 直链兜底",
     "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.15"
   },
   "bili-probe-macos-arm64": {
     "version": "2026.12.10",
     "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.15/bili-probe-macos-arm64",
-    "sha256": "aa02516e93effbe69856674aa721a78ebf11fc78cf2c887fac721fa008096eda",
+    "sha256": "b9d1b45470c4a841aa52ed8088dec75470c33733de71fdb69f401380ad129190",
     "notes": "Keepsake CI 构建（bili-probe-mac.json v2026.12.10），固定 tag 直链兜底",
     "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.15"
   }
