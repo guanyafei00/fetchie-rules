@@ -1,9 +1,9 @@
 {
-  "version": "0.3.15",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.3.15/Keepsake.Setup.0.3.15.exe",
-  "sha256": "1b25394546e4e30e21abd16663b5fabf560485ff0364a42ea8d4210843716db2",
-  "notes": "## 更新点\n\n**删帖判定更稳**\n- 源帖消失改为分级提示：先显示「疑似消失」（可能只是接口瞬断或列表滑动），连续多轮复核后才确认「源头已删」，大幅减少误报\n- 确认过的删帖会保留记录，不再随检查轮次消失\n- 部分返回的检查结果不再参与删帖判定（宁可晚报，不误报）\n\n**账号保护**\n- 新增平台检查预算：高频风险平台每天限制检查次数，超出自动顺延到第二天，避免高频访问触发站点风控\n- 检查失败触发熔断时，巡检也会暂停访问该站（此前只有下载会停）\n- 同一站点一天内多次触发熔断，将冷却到次日，相关订阅转为观察模式（发现新内容先记录，确认后恢复下载）\n- 「全部同步」执行前会先显示将检查多少订阅、多少个在冷却中，确认后才跑\n- 站点冷却中手动检查需要确认，并在本地记录操作日志\n\n**归档完整性**\n- 图集部分文件下载失败时不再显示为完整完成，会标注「部分成功（已获取数量/总数）」，重试即可补齐缺失文件\n- 新增归档清单：文件详情页可查看来源、抓取时间、应有/实有文件数，缺失的文件会如实标注\n- 迁移包恢复更完整：订阅的增量基线和删帖记录随包迁移，换机后不再误报删帖或重复下载\n- 修复换机后 AI 功能失效的问题（AI 密钥不再随迁移包迁移，新机器到设置重填即可）\n\n**下载进度**\n- 引擎安装、应用更新、订阅与手动任务下载均有进度显示\n\n**界面细节**\n- 弹窗支持键盘操作（Esc 关闭、Tab 焦点循环），按钮对比度提升\n- 订阅暂停/恢复改为即时生效，失败自动回退",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.3.15",
-  "built": "2026-12-10",
-  "sig": "rxmluZ1RP6E4zNypelvKXcDBOvde9CLpfFt/SO51+TGJBJY24SU0oaxaPlImqpImldVWekRWDMwFBXlqcO0YDA=="
+  "version": "0.5.5",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.5.5/Keepsake-Setup-0.5.5.exe",
+  "sha256": "f33723a0bfd607c75294e8d95ac25621a17a758d60ee953786fbacc9b556bfa7",
+  "notes": "## 更新点\n\n**任务页**\n- 粘贴栏移到最上方，「带字幕 / 仅音频 / 转写」三按钮恢复\n- 取消独立任务详情区，错误说明与已忽略改为在队列条内展开查看\n\n**修复**\n- 博主主页恢复「‹ 返回」按钮，可返回订阅列表\n- 引擎换装后启动探测带失败细节并退避重试，杀软扫描/文件占用等瞬时拒绝不再误判回滚好新版\n- AI 接口设置去重：只在「设置 → 转写与 AI」一处填写\n- 浏览器插件配对说明与实际入口对齐\n\n**性能（本版实装）**\n- 存储层换 SQLite WAL：千级订阅保存、万级文件扫描、千级任务入队均有数倍到百倍提速\n- 首次启动自动迁移，原 JSON 快照保留可随时回退",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.5.5",
+  "built": "2026-12-16",
+  "sig": "ZIOvxDeIvkCtBQQCgg++m/hAc3YZOnIIBMZclyUd3FGdKVrMLg0a52ajzxdr6oXXsmvG6RuXLKeC8k12wkjABg=="
 }
