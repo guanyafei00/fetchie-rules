@@ -1,9 +1,9 @@
 {
-  "version": "0.5.6",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.5.6/Keepsake-Setup-0.5.6.exe",
-  "sha256": "304a50ac677647dffdd122fd3fb1859679f1174b3446cf4f5f1247b01e5d2640",
-  "notes": "## 更新点\n\n**性能**\n- 存储层换 SQLite WAL：千级订阅保存、万级文件扫描、千级任务入队均有数倍到百倍提速；首次启动自动迁移，原 JSON 快照保留可随时回退\n- 档案库扫描目录签名缓存：万级文件库热点刷新 510ms → 33ms\n- 队列调度优化：批量入队一次提交，大批量任务不再逐条卡顿\n\n**任务队列修复**\n- 下载进程未退出时不再与其同写路径，避免新旧进程同时写坏文件\n- 订阅检查「多嫌疑死局」修复：同一批连续多轮无产出时按失败记账并退避，不再无限重推\n- 任务进度计数失真修复：跳过行不再计入进度分母，自动重试时计数重置\n- 看门狗不再误杀限速下载与 ffmpeg 合并中的静默任务\n- 非法链接不再被误判同源合并进同一任务\n- 封面清理改按作品聚合，B 站长分 P 系列封面不再反复丢失\n\n**界面**\n- 任务列表更新改为增量刷新，大量任务并发时界面更流畅\n\n## 升级注意\n\n- 首次启动会自动完成存储迁移，期间不要强制关闭应用；数据与订阅不受影响",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.5.6",
+  "version": "0.5.7",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.5.7/Keepsake-Setup-0.5.7.exe",
+  "sha256": "986bde671912263532aa628ef4ff10d73ec80beccebca117c867a1cefe4c2c68",
+  "notes": "订阅检查已修复：上一版每轮检查都报「r is not defined」失败，本版恢复正常；「需关注」状态会在下一轮检查成功后自动复位。\n\n其他修复与改进：\n- 断档补回溯/引擎就绪态查询/备份导入自启项/退出引擎子进程清理/Ctrl+K 手动添加入口等 5 处报错修复\n- 应用更新下载进度不再三处重复显示（设置页单条 + 离开设置页右下角小卡兜底）\n- 档案列表改滚动加载：翻到底自动续载，可翻完全部归档（数据全量在库）\n- 新增 no-undef 静态检查接入 CI，杜绝同类「作用域错位」bug 再进发布",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.5.7",
   "built": "2026-12-17",
-  "sig": "UaUZvk2YYltfScO4b+ODViYPLxYBkoVq4tgTpJ+Q1bz0JF9BuS98khqXXjgyN7x6p8iCjE1FtitKvi5zRs6aCw=="
+  "sig": "YkytDhAbV/0SoPkSvtP+o69bvx70Mceqm42fmvbPTb/N8sjvUsv0o0Z7wfUbHCuppkKygCsFI1AXrCzB2FUKAw=="
 }
