@@ -1,9 +1,9 @@
 {
-  "version": "0.5.5",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.5.5/Keepsake-0.5.5-x64.dmg",
-  "sha256": "fab884667931cb8dd1e622a9961a6a07e364ee3de0a90eb706592e18a2f13001",
-  "notes": "## 更新点\n\n**任务页**\n- 粘贴栏移到最上方，「带字幕 / 仅音频 / 转写」三按钮恢复\n- 取消独立任务详情区，错误说明与已忽略改为在队列条内展开查看\n\n**修复**\n- 博主主页恢复「‹ 返回」按钮，可返回订阅列表\n- 引擎换装后启动探测带失败细节并退避重试，杀软扫描/文件占用等瞬时拒绝不再误判回滚好新版\n- AI 接口设置去重：只在「设置 → 转写与 AI」一处填写\n- 浏览器插件配对说明与实际入口对齐\n\n**性能（本版实装）**\n- 存储层换 SQLite WAL：千级订阅保存、万级文件扫描、千级任务入队均有数倍到百倍提速\n- 首次启动自动迁移，原 JSON 快照保留可随时回退\n\n---\nApple Silicon（M 系列）机型如提示架构不一致，请到发布页下载 arm64 版手动安装；升级后即恢复自动更新。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.5.5",
-  "built": "2026-12-16",
-  "sig": "T824NB0i3ojYq2Zs6DVMcLfQ4+vDPNyHlMJt098gWzManTmvpB3+idvtx1uLLvPGOD6Ch0flEwrK0vqIUjXMBg=="
+  "version": "0.5.6",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.5.6/Keepsake-0.5.6-x64.dmg",
+  "sha256": "e0c0e220d5e986e1784b406cc3643b5b807860ccdd1aa6b44bb44ff262a2c369",
+  "notes": "## 更新点\n\n**性能**\n- 存储层换 SQLite WAL：千级订阅保存、万级文件扫描、千级任务入队均有数倍到百倍提速；首次启动自动迁移，原 JSON 快照保留可随时回退\n- 档案库扫描目录签名缓存：万级文件库热点刷新 510ms → 33ms\n- 队列调度优化：批量入队一次提交，大批量任务不再逐条卡顿\n\n**任务队列修复**\n- 下载进程未退出时不再与其同写路径，避免新旧进程同时写坏文件\n- 订阅检查「多嫌疑死局」修复：同一批连续多轮无产出时按失败记账并退避，不再无限重推\n- 任务进度计数失真修复：跳过行不再计入进度分母，自动重试时计数重置\n- 看门狗不再误杀限速下载与 ffmpeg 合并中的静默任务\n- 非法链接不再被误判同源合并进同一任务\n- 封面清理改按作品聚合，B 站长分 P 系列封面不再反复丢失\n\n**界面**\n- 任务列表更新改为增量刷新，大量任务并发时界面更流畅\n\n## 升级注意\n\n- 首次启动会自动完成存储迁移，期间不要强制关闭应用；数据与订阅不受影响",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.5.6",
+  "built": "2026-12-17",
+  "sig": "dZPzucezwjriWRLtUFz+gUQ1fgWPeMKKH91DpD4DSNdvlHHeDlrZitwmGfD4Qda4g3GZ97XNleHbyIUiLoYHDQ=="
 }
