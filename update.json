@@ -1,9 +1,9 @@
 {
-  "version": "0.5.7",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.5.7/Keepsake-Setup-0.5.7.exe",
-  "sha256": "986bde671912263532aa628ef4ff10d73ec80beccebca117c867a1cefe4c2c68",
-  "notes": "订阅检查已修复：上一版每轮检查都报「r is not defined」失败，本版恢复正常；「需关注」状态会在下一轮检查成功后自动复位。\n\n其他修复与改进：\n- 断档补回溯/引擎就绪态查询/备份导入自启项/退出引擎子进程清理/Ctrl+K 手动添加入口等 5 处报错修复\n- 应用更新下载进度不再三处重复显示（设置页单条 + 离开设置页右下角小卡兜底）\n- 档案列表改滚动加载：翻到底自动续载，可翻完全部归档（数据全量在库）\n- 新增 no-undef 静态检查接入 CI，杜绝同类「作用域错位」bug 再进发布",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.5.7",
+  "version": "0.5.8",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.5.8/Keepsake-Setup-0.5.8.exe",
+  "sha256": "6857c1a932744e32be10f72a7dbfc0da1ae4fa3a14670580e2b0a79c401c04dc",
+  "notes": "AI 拉取模型/摘要/翻译在代理网络环境下不再失败（fetch failed 已修复），AI 请求改走系统代理。\n\n其他修复与改进：\n- 更换接口地址保存后不再误清已存的 API Key（Key 框留空即保留）\n- 拉取模型失败时透出具体网络原因，不再只报笼统错误\n- 引擎装后探测失败时透出细节与杀毒软件白名单指引\n- 待处置「对照」改软件内直接对照弹层，无需先下载文件\n- AI 配置操作更直白：填好接口地址和 Key 直接点「拉取模型」，会自动保存",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.5.8",
   "built": "2026-12-17",
-  "sig": "YkytDhAbV/0SoPkSvtP+o69bvx70Mceqm42fmvbPTb/N8sjvUsv0o0Z7wfUbHCuppkKygCsFI1AXrCzB2FUKAw=="
+  "sig": "NZPqaeZF9VZwaZMOgMaV8d7+qc9dUTELgapU5Nda5+enJMrfILloqXGDJpr4vDage2CEZaNJ6+Kjrz/K0x0hBA=="
 }
