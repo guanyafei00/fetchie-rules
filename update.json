@@ -1,9 +1,9 @@
 {
-  "version": "0.5.8",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.5.8/Keepsake-Setup-0.5.8.exe",
-  "sha256": "6857c1a932744e32be10f72a7dbfc0da1ae4fa3a14670580e2b0a79c401c04dc",
-  "notes": "AI 拉取模型/摘要/翻译在代理网络环境下不再失败（fetch failed 已修复），AI 请求改走系统代理。\n\n其他修复与改进：\n- 更换接口地址保存后不再误清已存的 API Key（Key 框留空即保留）\n- 拉取模型失败时透出具体网络原因，不再只报笼统错误\n- 引擎装后探测失败时透出细节与杀毒软件白名单指引\n- 待处置「对照」改软件内直接对照弹层，无需先下载文件\n- AI 配置操作更直白：填好接口地址和 Key 直接点「拉取模型」，会自动保存",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.5.8",
-  "built": "2026-12-17",
-  "sig": "NZPqaeZF9VZwaZMOgMaV8d7+qc9dUTELgapU5Nda5+enJMrfILloqXGDJpr4vDage2CEZaNJ6+Kjrz/K0x0hBA=="
+  "version": "0.5.9",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.5.9/Keepsake-Setup-0.5.9.exe",
+  "sha256": "16eb51fc384f01ca18c10663e4ce0ace57ce50e212929d5b61341a5c4c9a06e6",
+  "notes": "引擎防重下修复（杀软拦截不再死循环）；任务条目「打开」按钮（系统默认程序直接播放/查看）；待处置「源头删除」确认机制——知道了三处静音，灰徽章保留随时可查，再删新内容恢复红色提醒；启动日志不再重放历史错误存档。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.5.9",
+  "built": "2026-12-18",
+  "sig": "ahlY5Bg0gng/+s7D5Ukv4u8HbjlK3ypZ0SJFJeVpvniMmpWQl0JnC4FSwP3x6ugfeFNKJrV4IfjJHerlMZhnAg=="
 }
