@@ -1,9 +1,9 @@
 {
-  "version": "0.5.9",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.5.9/Keepsake-Setup-0.5.9.exe",
-  "sha256": "16eb51fc384f01ca18c10663e4ce0ace57ce50e212929d5b61341a5c4c9a06e6",
-  "notes": "引擎防重下修复（杀软拦截不再死循环）；任务条目「打开」按钮（系统默认程序直接播放/查看）；待处置「源头删除」确认机制——知道了三处静音，灰徽章保留随时可查，再删新内容恢复红色提醒；启动日志不再重放历史错误存档。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.5.9",
+  "version": "0.6.0",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.6.0/Keepsake-Setup-0.6.0.exe",
+  "sha256": "2fcb7274dcfc688aa4f9820fa9be2d2819c472ea6be05ace1b468674bc8b352b",
+  "notes": "全下载通道断点续传——引擎/自更新/Whisper 模型/媒体直链中断后从断点继续，不再整包重来；续传记账三修复（双向回归验证）。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.6.0",
   "built": "2026-12-18",
-  "sig": "ahlY5Bg0gng/+s7D5Ukv4u8HbjlK3ypZ0SJFJeVpvniMmpWQl0JnC4FSwP3x6ugfeFNKJrV4IfjJHerlMZhnAg=="
+  "sig": "LhyM10ASD0wRGWAP57A5KaX92Sxeec56jNeguToRERmICKlsCBWkj5k490quf3I80b60H/c+AYwWkKzO+zqzAw=="
 }
