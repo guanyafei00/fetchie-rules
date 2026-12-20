@@ -1,9 +1,11 @@
 {
-  "version": "0.6.0",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.6.0/Keepsake-Setup-0.6.0.exe",
-  "sha256": "2fcb7274dcfc688aa4f9820fa9be2d2819c472ea6be05ace1b468674bc8b352b",
-  "notes": "全下载通道断点续传——引擎/自更新/Whisper 模型/媒体直链中断后从断点继续，不再整包重来；续传记账三修复（双向回归验证）。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.6.0",
-  "built": "2026-12-18",
-  "sig": "LhyM10ASD0wRGWAP57A5KaX92Sxeec56jNeguToRERmICKlsCBWkj5k490quf3I80b60H/c+AYwWkKzO+zqzAw=="
+  "version": "0.6.1",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.6.1/Keepsake-Setup-0.6.1.exe",
+  "sha256": "0f4ec40df04dbf055b74286bfd8fd0aa66953e623645744d75c6d0ef9b0ea4f2",
+  "notes": "稳定性与性能修复版：修复官方语言后缀字幕识别、媒体库与文稿索引缓存/SQLite 同步、断点续传残件与 416 场景、队列批量隔离与增量更新，以及侧栏图标和订阅作者头排版问题。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.6.1",
+  "built": "2026-12-20",
+  "issuedAt": 1797808815846,
+  "expiresAt": 1813360815846,
+  "sig": "Usa2N6PoYehOCmDNvmCExPGn+023peL/dwvEHyInOD3capOia0ZFf6aCJ6X+hicqi9zbgEweexRrqORvkf56CA=="
 }
