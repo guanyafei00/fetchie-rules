@@ -1,19 +1,19 @@
 {
-  "version": "0.6.1",
-  "notes": "稳定性与性能修复版：修复官方语言后缀字幕识别、媒体库与文稿索引缓存/SQLite 同步、断点续传残件与 416 场景、队列批量隔离与增量更新，以及侧栏图标和订阅作者头排版问题。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.6.1",
-  "built": "2026-12-20",
-  "issuedAt": 1797808815846,
-  "expiresAt": 1813360815846,
+  "version": "0.6.2",
+  "notes": "稳定性与安装包优化版。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.6.2",
+  "built": "2026-12-24",
+  "issuedAt": 1798132632918,
+  "expiresAt": 1813684632918,
   "builds": {
     "arm64": {
-      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.6.1/Keepsake-0.6.1-arm64.dmg",
-      "sha256": "5822f084868145b7f51e0c4aed943538f2724519bf954ea73dc04b7588883a2a"
+      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.6.2/Keepsake-0.6.2-arm64.dmg",
+      "sha256": "2825093458ba6ffcafdaa3b2741cdf246e1a8165de9469f1db41673f5f6264e0"
     },
     "x64": {
-      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.6.1/Keepsake-0.6.1-x64.dmg",
-      "sha256": "2aff32ea508412df5cdb3c60adf8fe71314176b06d6a8d7b5dcdff844e7327d2"
+      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.6.2/Keepsake-0.6.2-x64.dmg",
+      "sha256": "c0d6ed4356536c736aedf0bb39237c12547eef0ec512aab4c79f6218e8426a6a"
     }
   },
-  "sig": "P5Kw1DYajv/xQ8CDmd9DPGTLjANsuYpyGlg1lVISa8X14w15H+oa8nJfzCzRCQa2JyEQoYimNZLyBa5dM1SKDw=="
+  "sig": "VzdY5nKdh92oKHla3skkwibPMFy8f3V/vRxcW5R76zbLActQh0deP+OchsMubt2QELhfAIRhh0SdWIDVq87bCg=="
 }
