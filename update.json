@@ -1,11 +1,11 @@
 {
-  "version": "0.6.1",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.6.1/Keepsake-Setup-0.6.1.exe",
-  "sha256": "0f4ec40df04dbf055b74286bfd8fd0aa66953e623645744d75c6d0ef9b0ea4f2",
-  "notes": "稳定性与性能修复版：修复官方语言后缀字幕识别、媒体库与文稿索引缓存/SQLite 同步、断点续传残件与 416 场景、队列批量隔离与增量更新，以及侧栏图标和订阅作者头排版问题。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.6.1",
-  "built": "2026-12-20",
-  "issuedAt": 1797808815846,
-  "expiresAt": 1813360815846,
-  "sig": "Usa2N6PoYehOCmDNvmCExPGn+023peL/dwvEHyInOD3capOia0ZFf6aCJ6X+hicqi9zbgEweexRrqORvkf56CA=="
+  "version": "0.6.2",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.6.2/Keepsake-Setup-0.6.2.exe",
+  "sha256": "99672e50aea2968f814b4e33a19acf1b4d22cb1a88d6d79a679333f90400f785",
+  "notes": "稳定性与安装包优化版。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.6.2",
+  "built": "2026-12-24",
+  "issuedAt": 1798132632918,
+  "expiresAt": 1813684632918,
+  "sig": "RjtupdqP5HekbdkoINXX2LKNlhmtPIQKw66CZw3Zi41OpWu1F8jhwoVSHbsqhQexkNdbXZTotkTNErkKO/x4Dw=="
 }
