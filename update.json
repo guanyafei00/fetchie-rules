@@ -1,11 +1,12 @@
 {
-  "version": "0.6.3",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.6.3/Keepsake-Setup-0.6.3.exe",
-  "sha256": "259fa667e2aa59c6827340b044b86b26dca63df182a051224b492d4bcbb57593",
-  "notes": "数据安全版：新增备份与恢复、存储治理两块能力，修复多处可靠性问题。升级方式：软件内「检查更新」，或从本页直接下载安装包。\n\n## 新增\n\n### 备份与恢复\n- 设置页新增「备份与恢复」：一键把设置、数据库与文本快照打成整库快照（默认不含任何凭据），支持校验、轮转保留与恢复到新文件夹；恢复只写入你选定的文件夹，不覆盖当前正在使用的数据目录，替换前自动留回滚点。\n- 备份或恢复失败时通过前台提示、系统通知与手机推送告知。\n\n### 存储治理\n- 设置页新增「存储治理」：可为下载目录设置存储配额，占满后下载任务自动挂起并保留队列（清理空间或调大配额后自动续跑）。\n- 清理永远先预览后执行：预览只列候选文件不动数据，确认后才物理删除；可按文件类型、大小、时间与文稿状态筛选。\n- 勾选保护机制：被保护的文件任何清理都不会删除，防止误删重要存档。\n\n## 修复\n\n### 可靠性\n- 修复 B 站内容探针把网络层失败误报为「登录已过期」的问题：连接失败与真实风控现在分开提示，并附具体原因；探针在登录状态下不再覆盖会话指纹，降低误触发风控的概率（探针本体随下次引擎更新生效）。\n- 修复备份包导入时部",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.6.3",
-  "built": "2026-12-27",
-  "issuedAt": 1798355065290,
-  "expiresAt": 1813907065290,
-  "sig": "+wCtNGf3L38qmwsNa07ClJMBpsnnz5u12yhGMd6YPKmvPj9sSSpnVOjlasxiNQ9q2tcKehbmcPgcigRUeMCdBg=="
+  "version": "0.7.0",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.7.0/Keepsake-Setup-0.7.0.exe",
+  "sha256": "ba0ee731b98a33be950a38539711395c886b3021a004ea72a6c2ec3f8dd6e094",
+  "arch": "x64",
+  "notes": "数据安全与知识组织版：在 v0.6.3 基础上补齐完整性巡检、远程通知、导出导入、知识组织、风控执行、应用回收站与诊断能力，更新清单升级至 v3 签名格式。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.7.0",
+  "built": "2026-12-29",
+  "issuedAt": 1798556802221,
+  "expiresAt": 1814108802221,
+  "sig": "70cm9XbdhRzIVl+4zNuXbaILs6TIfZiWAWahgCQF2UiHNhgLT9Hh6Zq/eDK94n6MKwaKq0q2yoF3Qsq1SQhVCA=="
 }
