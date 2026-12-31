@@ -1,19 +1,19 @@
 {
-  "version": "0.7.0",
-  "notes": "数据安全与知识组织版：在 v0.6.3 基础上补齐完整性巡检、远程通知、导出导入、知识组织、风控执行、应用回收站与诊断能力，更新清单升级至 v3 签名格式。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.7.0",
-  "built": "2026-12-29",
-  "issuedAt": 1798556802221,
-  "expiresAt": 1814108802221,
+  "version": "0.7.1",
+  "notes": "知识库修复与对接版：修复知识库「生成笔记」按钮点击无反应，并加入知识库对接（Obsidian 目录直连、IMA、Notion、zip 导出）；同时并入删除记忆与订阅级媒体类型过滤。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.7.1",
+  "built": "2026-12-31",
+  "issuedAt": 1798686270550,
+  "expiresAt": 1814238270550,
   "builds": {
     "arm64": {
-      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.7.0/Keepsake-0.7.0-arm64.dmg",
-      "sha256": "999a4ec463ac27f39eea5841e8a52ef7d5192a091784246c3c230569bf9cb674"
+      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.7.1/Keepsake-0.7.1-arm64.dmg",
+      "sha256": "916aa5458b8e23e7003cdb4f90a3a15e6f8eee22d6cc59e437be9464afb2b9a5"
     },
     "x64": {
-      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.7.0/Keepsake-0.7.0-x64.dmg",
-      "sha256": "471cf1211231c6e52020b2df35ad88f77b011665394fd2023dbc3951cbbbbee5"
+      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.7.1/Keepsake-0.7.1-x64.dmg",
+      "sha256": "620e08f161e3221d79a973cd1a9eb692384a53cc385eaba34d86bd6832273658"
     }
   },
-  "sig": "iOXx1ignKupMKK+jZsxnjkOZxnvRY4Ee+Rq3LX96lyaFABDk29mxjMRfvmPhaoxfKjCU81fkZxV6PX0gbOAjDA=="
+  "sig": "5BmeujsBvZYMuc+ld7DpcKfhnGQ6oWDnX9XM1JTuXnQ0gnCBOJoMeul9hBGEaaV806r1pZRh3q0Zn56D689iAg=="
 }
