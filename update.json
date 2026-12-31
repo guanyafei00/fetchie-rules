@@ -1,12 +1,12 @@
 {
-  "version": "0.7.1",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.7.1/Keepsake-Setup-0.7.1.exe",
-  "sha256": "aeb6f7176257942fb3111ecda582b70e5f5a361a8d26a7b79b8383274d4f0379",
+  "version": "0.8.0",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.8.0/Keepsake-Setup-0.8.0.exe",
+  "sha256": "893f17123776eb4fc4cae98ad3288560f2e18b56976929c568dc238e17a5a731",
   "arch": "x64",
-  "notes": "知识库修复与对接版：修复知识库「生成笔记」按钮点击无反应，并加入知识库对接（Obsidian 目录直连、IMA、Notion、zip 导出）；同时并入删除记忆与订阅级媒体类型过滤。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.7.1",
+  "notes": "转写多引擎与阅读工作台版：加入应用内依赖安装、字幕工作台、截图 OCR、说话人分离、感知去重、模型目录自定义与独立阅读页。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.8.0",
   "built": "2026-12-31",
-  "issuedAt": 1798686270550,
-  "expiresAt": 1814238270550,
-  "sig": "p514bGsrk4/ju3o6ztq0reFGbsPhkmOqju3m/m60ux9yaYHk7CG1j8/tQgZM3dq/A0bsgcfFxOe0EWpuc5GYDw=="
+  "issuedAt": 1798735389115,
+  "expiresAt": 1814287389115,
+  "sig": "O/dUsQJSNgU+UowajUxgVUdjURjKFlchGvGJUa1zPUc468uXlRNVeckyi/Ot/wxmsyanoGy/MGDlZdA7SQEQAg=="
 }
