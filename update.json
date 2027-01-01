@@ -1,12 +1,12 @@
 {
-  "version": "0.8.1",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.8.1/Keepsake-Setup-0.8.1.exe",
-  "sha256": "9259adff2bc83a4da33791a9a67f8d0841d6609e3b002b8f82460a94ecfe91f8",
+  "version": "0.9.0",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.9.0/Keepsake-Setup-0.9.0.exe",
+  "sha256": "ea4a681190b0276e2aea7503ed0ce8e012069a9047e476d0f06962b3ba3843df",
   "arch": "x64",
-  "notes": "自动标签与结构化笔记、性能基准与门禁版：新增可关闭的规则+AI 自动标签与带引用溯源的结构化笔记、AI 用量与成本可见、所有进度条统一品牌渐变，并完成 10 万条基准与性能门禁。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.8.1",
+  "notes": "手机只读访问、同步、订阅增强、评论区归档与两个免 Python 的本地转写引擎：新增手机浏览器只读查看、元数据同步、JSON Feed 与播客保留期、B站/YouTube 评论区归档，以及基于 Sherpa-ONNX 的原生转写引擎与模型管理。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.9.0",
   "built": "2027-01-01",
-  "issuedAt": 1798774924567,
-  "expiresAt": 1814326924567,
-  "sig": "cP1C7JhXRA2FRYy9Ln8b+UJQ4UNT2wZWnBtAgLvBgjf+FxjVGlU9KseMD4z31DgNTntN2pNRfG8TGceq//zRDQ=="
+  "issuedAt": 1798812413972,
+  "expiresAt": 1814364413972,
+  "sig": "KU4yiqYoXaIp9VpYK3eHFZBIjc72MggIg0wAY9Q81iDO+CoyG5MxMhSGqLrWb9OXVpv5oV+N1qgclUcociDkDQ=="
 }
