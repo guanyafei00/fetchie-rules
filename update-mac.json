@@ -1,19 +1,19 @@
 {
-  "version": "0.8.1",
-  "notes": "自动标签与结构化笔记、性能基准与门禁版：新增可关闭的规则+AI 自动标签与带引用溯源的结构化笔记、AI 用量与成本可见、所有进度条统一品牌渐变，并完成 10 万条基准与性能门禁。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.8.1",
+  "version": "0.9.0",
+  "notes": "手机只读访问、同步、订阅增强、评论区归档与两个免 Python 的本地转写引擎：新增手机浏览器只读查看、元数据同步、JSON Feed 与播客保留期、B站/YouTube 评论区归档，以及基于 Sherpa-ONNX 的原生转写引擎与模型管理。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.9.0",
   "built": "2027-01-01",
-  "issuedAt": 1798774924567,
-  "expiresAt": 1814326924567,
+  "issuedAt": 1798812413972,
+  "expiresAt": 1814364413972,
   "builds": {
     "arm64": {
-      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.8.1/Keepsake-0.8.1-arm64.dmg",
-      "sha256": "080665da68280fcd7e65e1114e6ca76f55c525f218f0871a20f9437dcc19e898"
+      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.9.0/Keepsake-0.9.0-arm64.dmg",
+      "sha256": "d9e43b4613e358baa654c34074372edd444e3625948bcc49a823dbe7864dc1fd"
     },
     "x64": {
-      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.8.1/Keepsake-0.8.1-x64.dmg",
-      "sha256": "757dccf4dd84d7009f37354841d5565e838eb4bae4a52fd8e490c7cb8d904a41"
+      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.9.0/Keepsake-0.9.0-x64.dmg",
+      "sha256": "3129f2f9b22ee57a906f0b685f2d428d85cba868176d13f4e38200991cea5e72"
     }
   },
-  "sig": "7MrimZRqQuBoa3/TMXKH11641Unxod9zRnehTFqYYf3Ux/N2WrRszjDQ+MFVkXs92L80k0RLHOQHXCrSyY8HAw=="
+  "sig": "340mUJxn6uFbGGC7dEU1GPov4+oFbIP3jpZeO+7m3t1pKlE03aBGITer638nHRBT070HCof500znUnl3V9NjBw=="
 }
