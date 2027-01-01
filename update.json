@@ -1,12 +1,12 @@
 {
-  "version": "0.8.0",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.8.0/Keepsake-Setup-0.8.0.exe",
-  "sha256": "893f17123776eb4fc4cae98ad3288560f2e18b56976929c568dc238e17a5a731",
+  "version": "0.8.1",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.8.1/Keepsake-Setup-0.8.1.exe",
+  "sha256": "9259adff2bc83a4da33791a9a67f8d0841d6609e3b002b8f82460a94ecfe91f8",
   "arch": "x64",
-  "notes": "转写多引擎与阅读工作台版：加入应用内依赖安装、字幕工作台、截图 OCR、说话人分离、感知去重、模型目录自定义与独立阅读页。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.8.0",
-  "built": "2026-12-31",
-  "issuedAt": 1798735389115,
-  "expiresAt": 1814287389115,
-  "sig": "O/dUsQJSNgU+UowajUxgVUdjURjKFlchGvGJUa1zPUc468uXlRNVeckyi/Ot/wxmsyanoGy/MGDlZdA7SQEQAg=="
+  "notes": "自动标签与结构化笔记、性能基准与门禁版：新增可关闭的规则+AI 自动标签与带引用溯源的结构化笔记、AI 用量与成本可见、所有进度条统一品牌渐变，并完成 10 万条基准与性能门禁。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.8.1",
+  "built": "2027-01-01",
+  "issuedAt": 1798774924567,
+  "expiresAt": 1814326924567,
+  "sig": "cP1C7JhXRA2FRYy9Ln8b+UJQ4UNT2wZWnBtAgLvBgjf+FxjVGlU9KseMD4z31DgNTntN2pNRfG8TGceq//zRDQ=="
 }
