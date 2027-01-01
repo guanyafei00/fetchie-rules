@@ -1,19 +1,19 @@
 {
-  "version": "0.8.0",
-  "notes": "转写多引擎与阅读工作台版：加入应用内依赖安装、字幕工作台、截图 OCR、说话人分离、感知去重、模型目录自定义与独立阅读页。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.8.0",
-  "built": "2026-12-31",
-  "issuedAt": 1798735389115,
-  "expiresAt": 1814287389115,
+  "version": "0.8.1",
+  "notes": "自动标签与结构化笔记、性能基准与门禁版：新增可关闭的规则+AI 自动标签与带引用溯源的结构化笔记、AI 用量与成本可见、所有进度条统一品牌渐变，并完成 10 万条基准与性能门禁。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.8.1",
+  "built": "2027-01-01",
+  "issuedAt": 1798774924567,
+  "expiresAt": 1814326924567,
   "builds": {
     "arm64": {
-      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.8.0/Keepsake-0.8.0-arm64.dmg",
-      "sha256": "1ac4ecb7b79c9455d7654672b0b41029012af97c7851defbe61ae71592af1728"
+      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.8.1/Keepsake-0.8.1-arm64.dmg",
+      "sha256": "080665da68280fcd7e65e1114e6ca76f55c525f218f0871a20f9437dcc19e898"
     },
     "x64": {
-      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.8.0/Keepsake-0.8.0-x64.dmg",
-      "sha256": "c774fbed1bf6e958a33da687c672c158dd24b713e549252703bee62ea1e25b95"
+      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.8.1/Keepsake-0.8.1-x64.dmg",
+      "sha256": "757dccf4dd84d7009f37354841d5565e838eb4bae4a52fd8e490c7cb8d904a41"
     }
   },
-  "sig": "Qq/F8me+bOeKhzxMXPCap17alVibfGUz5R15LDtsxK2Iu/PapojD2KFXNkEfaZWVJuP0BuibISlSKOZURpB5Ag=="
+  "sig": "7MrimZRqQuBoa3/TMXKH11641Unxod9zRnehTFqYYf3Ux/N2WrRszjDQ+MFVkXs92L80k0RLHOQHXCrSyY8HAw=="
 }
