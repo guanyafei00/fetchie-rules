@@ -2,21 +2,46 @@
 <html lang="zh">
 <head>
 <meta charset="UTF-8">
-<title>Keepsake · 规则文件与版本</title>
+<title>Keepsake · 更新清单与规则文件</title>
 <style>
-  body { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; background: #f5f6f8; color: #1c2027; max-width: 680px; margin: 48px auto; padding: 0 20px; }
-  h1 { font-size: 20px; } code { background: #eef0f3; border-radius: 6px; padding: 2px 8px; font-size: 13px; }
-  .card { background: #fff; border: 1px solid #e4e7ec; border-radius: 12px; padding: 18px 22px; margin: 16px 0; line-height: 1.8; font-size: 14px; }
+  body { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; background: #f5f6f8; color: #1c2027; max-width: 760px; margin: 48px auto; padding: 0 20px; }
+  h1 { font-size: 20px; } h2 { font-size: 15px; margin-top: 0; }
+  code { background: #eef0f3; border-radius: 6px; padding: 2px 8px; font-size: 13px; }
+  .card { background: #fff; border: 1px solid #e4e7ec; border-radius: 12px; padding: 18px 22px; margin: 16px 0; line-height: 1.9; font-size: 14px; }
   a { color: #b45309; }
+  ul { margin: 6px 0 0; padding-left: 20px; }
 </style>
 </head>
 <body>
-<h1>Keepsake 规则文件</h1>
+<h1>Keepsake 更新清单与规则文件</h1>
 <div class="card">
-  软件启动时读一次这里的规则，之后每 6 小时再读一次。规则用来调整对各站点的请求节奏。
+  软件的自动更新清单（双端）与引擎校验清单都发布在本页同一目录下；启动时读一次规则，之后每 6 小时再读一次。
 </div>
 <div class="card">
-  规则文件：<a href="rules.json">rules.json</a> · 当前版本：<code>2026-10-05</code>
+  <h2>更新清单（自动更新）</h2>
+  <ul>
+    <li>Windows： <a href="update.json">update.json</a> · 当前版本：<code id="ver">v0.9.1</code></li>
+    <li>macOS（arm64 / x64 双架构）： <a href="update-mac.json">update-mac.json</a></li>
+    <li>引擎校验清单： <a href="engine-stable.json">engine-stable.json</a> · <a href="engine-dev.json">engine-dev.json</a>（按 pin 机制滞后一个应用版本）</li>
+    <li>风控规则： <a href="rules.json">rules.json</a> · 当前版本：<code>2026-10-05</code></li>
+    <li>全部版本与安装包： <a href="https://github.com/guanyafei00/Keepsake/releases">GitHub Releases</a></li>
+  </ul>
 </div>
+<div class="card">
+  <h2>手动校验安装包 SHA-256（可选）</h2>
+  每个版本的安装包随 Release 附带 <a href="https://github.com/guanyafei00/Keepsake/releases/latest">SHA256SUMS.txt</a>，下载后可手动核对：
+  <ul>
+    <li>Windows（PowerShell）：<code>Get-FileHash .\Keepsake-Setup-x.y.z.exe -Algorithm SHA256</code></li>
+    <li>macOS / Linux：<code>shasum -a 256 Keepsake-x.y.z-mac-arm64.zip</code></li>
+    <li>比对结果与 <code>SHA256SUMS.txt</code> 中对应行一致即校验通过。</li>
+  </ul>
+  当前版本未做代码签名/公证：Windows 弹 SmartScreen 时点「更多信息 → 仍要运行」；macOS 右键 →「打开」。详见仓库 README。
+</div>
+<script>
+  fetch('update.json', { cache: 'no-store' }).then(r => r.json()).then(j => {
+    const el = document.getElementById('ver');
+    if (el && j && j.version) el.textContent = 'v' + j.version;
+  }).catch(() => {});
+</script>
 </body>
 </html>
