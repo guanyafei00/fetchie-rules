@@ -1,19 +1,19 @@
 {
-  "version": "0.9.1",
-  "notes": "界面与升级稳定性修复版：修复升级时「无法卸载旧版」报错并加中文重试指引，压缩守护页本地转写设置卡高度，系统与守护设置页改为两列自动排布。沿用已上架的 Sherpa-ONNX、SenseVoiceSmall + Silero VAD 等五个转写引擎与模型管理，无需重复设置。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.9.1",
+  "version": "0.9.2",
+  "notes": "V09 自查修复与插件权限版：修复 v0.9 系列自查发现的 7 类缺陷（同步、订阅、评论归档、引擎管理），新增插件/适配器权限体系（插件名白名单、越界拒载、权限清单可见、一键回退随包插件）。沿用已上架的 Sherpa-ONNX、SenseVoiceSmall + Silero VAD 等五个转写引擎与模型管理，无需重复设置。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.9.2",
   "built": "2027-01-02",
-  "issuedAt": 1798853328417,
-  "expiresAt": 1814405328417,
+  "issuedAt": 1798875873625,
+  "expiresAt": 1814427873625,
   "builds": {
     "arm64": {
-      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.9.1/Keepsake-0.9.1-arm64.dmg",
-      "sha256": "d174cf8601f0bb714444578754fc583ba2a8bf49acb7619cc84528d3751ba704"
+      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.9.2/Keepsake-0.9.2-arm64.dmg",
+      "sha256": "fa9b06006f09825ac80eb6e9d0de4c86f7e57c99b45f8d295d08addf1caab624"
     },
     "x64": {
-      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.9.1/Keepsake-0.9.1-x64.dmg",
-      "sha256": "65fc020b6844651532d5b1a05c8dd078477140e6026d9afec9bcc60f07203590"
+      "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.9.2/Keepsake-0.9.2-x64.dmg",
+      "sha256": "e97586a802f2159b9e113d2333bfc1814f527f31218c236043acd1da005d3a82"
     }
   },
-  "sig": "Njidm2dgicEor30nKS1bER9pSEVMFw9pDlRPcZSDet60dfMHpf0Ybb+SwgpM0xhO248MkYIc+zZcDt/ssPchDg=="
+  "sig": "UO6TWMgO5cCRKbPjS93CaIIE1uehWp7zSYrSDAD6qsD/mjwY4AdwMx3vWRsrO+sKAjaaoXtSVSVG7lLwbiMHAQ=="
 }
