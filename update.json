@@ -1,12 +1,12 @@
 {
-  "version": "0.9.1",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.9.1/Keepsake-Setup-0.9.1.exe",
-  "sha256": "dc8f7c7864091ed03d1e967125ab9ef08f5190a4e0de9e4fbf6efdad7f287b10",
+  "version": "0.9.2",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.9.2/Keepsake-Setup-0.9.2.exe",
+  "sha256": "d0161aed86f8146b43eeff8aee31fc07aa1a37e10c3ab468efe0c05af993f387",
   "arch": "x64",
-  "notes": "界面与升级稳定性修复版：修复升级时「无法卸载旧版」报错并加中文重试指引，压缩守护页本地转写设置卡高度，系统与守护设置页改为两列自动排布。沿用已上架的 Sherpa-ONNX、SenseVoiceSmall + Silero VAD 等五个转写引擎与模型管理，无需重复设置。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.9.1",
+  "notes": "V09 自查修复与插件权限版：修复 v0.9 系列自查发现的 7 类缺陷（同步、订阅、评论归档、引擎管理），新增插件/适配器权限体系（插件名白名单、越界拒载、权限清单可见、一键回退随包插件）。沿用已上架的 Sherpa-ONNX、SenseVoiceSmall + Silero VAD 等五个转写引擎与模型管理，无需重复设置。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.9.2",
   "built": "2027-01-02",
-  "issuedAt": 1798853328417,
-  "expiresAt": 1814405328417,
-  "sig": "sAyddiH5+EQLNr8l2vptlL7lON+pd/gU5Oet32fcUmHDDT093TT8/Q3f2ytE7W+p/VXub3Ri+wAgCqThUL1IDg=="
+  "issuedAt": 1798875873625,
+  "expiresAt": 1814427873625,
+  "sig": "CNhdxdiGVS2dTr24zGKVuJECcsq+TK41jPrHjYG/Z+hnudMMPUGPyiiC2oebbof1FClenNLOHH+k2PmwpuBJDw=="
 }
