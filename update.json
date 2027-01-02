@@ -1,12 +1,12 @@
 {
-  "version": "0.9.0",
-  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.9.0/Keepsake-Setup-0.9.0.exe",
-  "sha256": "ea4a681190b0276e2aea7503ed0ce8e012069a9047e476d0f06962b3ba3843df",
+  "version": "0.9.1",
+  "url": "https://github.com/guanyafei00/Keepsake/releases/download/v0.9.1/Keepsake-Setup-0.9.1.exe",
+  "sha256": "dc8f7c7864091ed03d1e967125ab9ef08f5190a4e0de9e4fbf6efdad7f287b10",
   "arch": "x64",
-  "notes": "手机只读访问、同步、订阅增强、评论区归档与两个免 Python 的本地转写引擎：新增手机浏览器只读查看、元数据同步、JSON Feed 与播客保留期、B站/YouTube 评论区归档，以及基于 Sherpa-ONNX 的原生转写引擎与模型管理。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
-  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.9.0",
-  "built": "2027-01-01",
-  "issuedAt": 1798812413972,
-  "expiresAt": 1814364413972,
-  "sig": "KU4yiqYoXaIp9VpYK3eHFZBIjc72MggIg0wAY9Q81iDO+CoyG5MxMhSGqLrWb9OXVpv5oV+N1qgclUcociDkDQ=="
+  "notes": "界面与升级稳定性修复版：修复升级时「无法卸载旧版」报错并加中文重试指引，压缩守护页本地转写设置卡高度，系统与守护设置页改为两列自动排布。沿用已上架的 Sherpa-ONNX、SenseVoiceSmall + Silero VAD 等五个转写引擎与模型管理，无需重复设置。升级方式：软件内「检查更新」，或从本页直接下载安装包。",
+  "page": "https://github.com/guanyafei00/Keepsake/releases/tag/v0.9.1",
+  "built": "2027-01-02",
+  "issuedAt": 1798853328417,
+  "expiresAt": 1814405328417,
+  "sig": "sAyddiH5+EQLNr8l2vptlL7lON+pd/gU5Oet32fcUmHDDT093TT8/Q3f2ytE7W+p/VXub3Ri+wAgCqThUL1IDg=="
 }
